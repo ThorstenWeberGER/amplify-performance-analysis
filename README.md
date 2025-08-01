@@ -1,8 +1,6 @@
-# amplify-performance-analysis
-Due dilligence of a streaming services company
 # Mini-Project: Amplify Performance Analysis
 
-![Performance Analyse Diagramm](images\amplify_logo.png)
+![Performance Analyse Diagramm](\images\amplify_logo.png)
 
 
 > Performance analysis of a music streaming service company.
@@ -35,13 +33,13 @@ Basis for analysis were data from 2018 - 2023 (users, subscriptions, revenue, co
 * **Cost-of-Revenue Imbalance** betweeh Premium users at USD 9 and ad-supported users at USD 1. Investigate licensing terms, payment-processing fees, and delivery costs to explain the ten-fold gap.
 * **Net Loss Trajectory** have accelerated in the past eight quarters. Without corrective measures, further scaling may erode investor confidence.
 
-[Full report here](deliverables\Amplify_Analysis_Project_Summary.pdf)
+[Full report here](\deliverables\Amplify_Analysis_Project_Summary.pdf)
 
 #### C-Level Dashboard
 
 As every of our stakeholders has a specific point of view it clearly makes sense to create three focused dashboards. As this is a small project, I will not adress further design and development decision.
 
-![Dashboard View](images\dashboard_screenshot.jpg)
+![Dashboard View](\images\dashboard_screenshot.jpg)
 
 [Link to Tableau Online](https://public.tableau.com/app/profile/thorsten.weber/viz/amplify_c_levels/RevenueView)
 
