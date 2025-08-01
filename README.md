@@ -41,8 +41,6 @@ As every of our stakeholders has a specific point of view it clearly makes sense
 
 ![Dashboard View](images/dashboard_screenshot.jpg)
 
-https://github.com/ThorstenWeberGER/amplify-performance-analysis/blob/main/
-
 [Link to Tableau Online](https://public.tableau.com/app/profile/thorsten.weber/viz/amplify_c_levels/RevenueView)
 
 ## Skills built
