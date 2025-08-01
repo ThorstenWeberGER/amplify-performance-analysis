@@ -39,7 +39,9 @@ Basis for analysis were data from 2018 - 2023 (users, subscriptions, revenue, co
 
 As every of our stakeholders has a specific point of view it clearly makes sense to create three focused dashboards. As this is a small project, I will not adress further design and development decision.
 
-![Dashboard View](\images\dashboard_screenshot.jpg)
+![Dashboard View](images/dashboard_screenshot.jpg)
+
+https://github.com/ThorstenWeberGER/amplify-performance-analysis/blob/main/
 
 [Link to Tableau Online](https://public.tableau.com/app/profile/thorsten.weber/viz/amplify_c_levels/RevenueView)
 
