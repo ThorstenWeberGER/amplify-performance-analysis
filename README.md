@@ -1,6 +1,6 @@
 # Mini-Project: Amplify Performance Analysis
 
-![Performance Analyse Diagramm](\images\amplify_logo.png)
+![Performance Analyse Diagramm](images/amplify_logo.png)
 
 
 > Performance analysis of a music streaming service company.
