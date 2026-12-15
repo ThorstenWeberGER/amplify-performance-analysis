@@ -1,57 +1,62 @@
 ![Amplify performance analysis: revenue, users and costs of a music streaming service, in three C-level Tableau dashboards built from raw CSV data via SQLite. The right side shows the real Revenue Dashboard](docs/hero-banner.png)
 
-# Mini-Project: Amplify Performance Analysis
+# Mini-project: Amplify performance analysis
 
 > Performance analysis of a music streaming service company.
 
-## Project Goal
-**Support CxO** by data analysis and creation of dashboards answering different business questions of the Head of Strategy, Head of Sales and Head of Operations. Basically, they need a go-to-dashboard for strategic and operational informational and decision making. 
-The company we are looking at is a online music streaming company offering a free tier and a subscription model - very similar to Spotify. 
+The company's revenue grows fast, but its costs grow faster, so its quarterly losses keep getting deeper. In Q1 2024 it lost USD 231 M. My team analysed its data, built dashboards for its CxO and wrote the executive summary below.
 
-Basis for analysis were data from 2018 - 2023 (users, subscriptions, revenue, cost of service and more).
+## Executive summary
 
-### Milestones of Project
-* Exploratory Data Analysis of raw data
-* Create an SQLlite database, clean, transform data and create new features
-* Export data to Tableau, create dashboards and generate insights
-* Write a management summary and present findings to stakeholders
+### Status quo
 
-## EXECUTIVE SUMMARY
+* **Strong top-line growth**: Revenue rose from 902 M USD in 2018 to $3.04 B in Q1 2024, an average annual increase of 22.5 %. A growing user base of 515 M and the profitable subscription model drive this growth.
+* **Bigger operating losses**: Costs have increased by 25% a year overall, most of all in Research & Development. R&D bears a 37% share of all central costs. Cost of revenue, by contrast, seems well controlled.
+* **Quarterly losses deepened**: Gross profit is growing (USD 776 M in Q1 2024), but the cost increase above leads to losses of **USD -231 M in Q1 2024**.
 
-#### Status quo
-* **Strong Top-Line_Growth**: Revenue rose from  902 M USD in 2018 to $3.04 B in Q1 2024, an average annual increase of 22.5 %. Driving factors are a growing user base of 515 M and the profitable subscription model.
+### Areas for improvement
 
-* **Bigger operating losses**: Costs have increased yearly by 25% overall but especially by Research & Develeopment which bear 37% share of all central costs. Besides that cost of revenue seems well controled.
-
-* **Quarterly losses deepened**: Although we see a growing gross profit (USD 776 M in Q1 2024) the previously mentioned cost increase leads to losses of **USD -231 M in Q1 2024**.
-
-#### Areas for improvement
- 
-* **R&D Spend** has doubled since 2022 and now absorbs half of all central costs. A clear investment road-map with measurable pay-offs is essential to justify this level of expenditure.
-* **Advertising Advertising gross profit** swung from a record high of low USD 40 M in 2022 to negative territory. Pricing, inventory quality, and cost allocation need review.
-* **Cost-of-Revenue Imbalance** betweeh Premium users at USD 9 and ad-supported users at USD 1. Investigate licensing terms, payment-processing fees, and delivery costs to explain the ten-fold gap.
-* **Net Loss Trajectory** have accelerated in the past eight quarters. Without corrective measures, further scaling may erode investor confidence.
+* **R&D spend** has doubled since 2022 and now absorbs half of all central costs. A clear investment road-map with measurable pay-offs is essential to justify this level of spending.
+* **Advertising gross profit** swung from a record high of low USD 40 M in 2022 to negative territory. Pricing, inventory quality and cost allocation need review.
+* **Cost of revenue** is out of balance between Premium users at USD 9 and ad-supported users at USD 1. Investigate licensing terms, payment-processing fees and delivery costs to explain the ten-fold gap.
+* **Net losses** have accelerated in the past eight quarters. Without corrective measures, further scaling may erode investor confidence.
 
 [Full report here](\deliverables\Amplify_Analysis_Project_Summary.pdf)
 
-#### C-Level Dashboard
+## C-level dashboard
 
-As every of our stakeholders has a specific point of view it clearly makes sense to create three focused dashboards. As this is a small project, I will not adress further design and development decision.
+Each stakeholder has a specific point of view, so we created three focused dashboards. As this is a small project, I will not address further design and development decisions.
 
 ![Dashboard View](images/dashboard_screenshot.jpg)
 
 [Link to Tableau Online](https://public.tableau.com/app/profile/thorsten.weber/viz/amplify_c_levels/RevenueView)
 
+## Project goal
+
+**Support CxO** with data analysis and dashboards. They answer the business questions of the Head of Strategy, the Head of Sales and the Head of Operations. They need a go-to dashboard for strategic and operational information and decision making.
+
+The company is an online music streaming company with a free tier and a subscription model, very similar to Spotify. The analysis uses data from 2018 to 2023: users, subscriptions, revenue, cost of service and more.
+
+### Milestones of the project
+
+* Exploratory Data Analysis of the raw data
+* Create an SQLite database, clean and transform the data, and create new features
+* Export the data to Tableau, create dashboards and generate insights
+* Write a management summary and present the findings to stakeholders
+
 ## Skills built
-#### Hard skills
+
+### Hard skills
+
 * Setup `SQLlite` database and migrate data 
 * `Answer business questions` with insights based on data and use of `financial KPIs`
 * Design a `Tableau` dashboard and conduct `exploratory data analysis`
 * Write a concise C-level-oriented `executive summary`
-  
-#### Soft skills 
-As this was a fast-paced two days group task with a clear leader fun, frustration, different behaviour and maybe some chaos could be expected. At least by the more experienced like me. It was fun and I could apply much of my knowledge about *
-`leading teams`, `remote collaboration`, `integrating introvert` and `assigning tasks`, `aligning on tight timings` and short deadlines.  
 
-#### My personal takeway
-> Working with state-of-the-art technology on challanging projects is great! But the team, the human factor is making project work interesting and fun. I thrive in diverse and multinational team environments.
+### Soft skills
+
+This was a fast-paced, two-day group task with a clear leader. The more experienced among us, like me, could expect fun, frustration, different behaviour and maybe some chaos. It was fun, and I could apply much of my knowledge about `leading teams`, `remote collaboration`, `integrating introvert` and `assigning tasks`, `aligning on tight timings` and short deadlines.
+
+### My personal takeaway
+
+> Working with state-of-the-art technology on challenging projects is great! But the team, the human factor, makes project work interesting and fun. I thrive in diverse and multinational team environments.
