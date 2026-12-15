@@ -1,7 +1,6 @@
+![Amplify performance analysis: revenue, users and costs of a music streaming service, in three C-level Tableau dashboards built from raw CSV data via SQLite. The right side shows the real Revenue Dashboard](docs/hero-banner.png)
+
 # Mini-project: Amplify performance analysis
-
-![Performance Analyse Diagramm](images/amplify_logo.png)
-
 
 > Performance analysis of a music streaming service company.
 
