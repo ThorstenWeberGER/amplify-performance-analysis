@@ -16,7 +16,7 @@ The company's revenue grows fast, but its costs grow faster, so its quarterly lo
 
 ### Areas for improvement
 
-* **R&D spend** has doubled since 2022 and now absorbs about half of all central costs. A clear investment road-map with measurable pay-offs is essential to justify this level of spending.
+* **R&D spend** has more than doubled since Q1 2021 and now absorbs about half of all central costs. A clear investment road-map with measurable pay-offs is essential to justify this level of spending.
 * **Advertising gross profit** swung from a record high of USD 42 M in Q4 2021 to negative territory. Pricing, inventory quality and cost allocation need review.
 * **Cost of revenue** is out of balance between Premium users at USD 9 and ad-supported users at USD 1. Investigate licensing terms, payment-processing fees and delivery costs to explain the nine-fold gap.
 * **Net losses** have accelerated in the past eight quarters. Without corrective measures, further scaling may erode investor confidence.
